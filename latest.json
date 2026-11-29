@@ -1,24 +1,93 @@
 {
-  "generated_at": "2026-11-29T12:01:48Z",
+  "generated_at": "2026-11-29T16:01:48Z",
   "highest_rsi": {
-    "close": 0.14813,
+    "close": 0.14832,
     "rank": 1,
-    "rsi": 83.94648829431443,
+    "rsi": 86.25698324022338,
     "symbol": "JSTUSDT",
-    "timestamp": "2026-11-29T08:00:00Z"
+    "timestamp": "2026-11-29T12:00:00Z"
   },
   "leader_snapshot_date": "2026-11-18",
-  "signals": [],
+  "signals": [
+    {
+      "close": 1.5409,
+      "cluster_changed": true,
+      "current_cluster": 2,
+      "current_cluster_rsi_mean": 66.03029188490638,
+      "initial": false,
+      "is_highest_rsi": true,
+      "is_top_rsi_cluster": true,
+      "previous_cluster": 1,
+      "rsi": 29.65686274509794,
+      "rsi_rank": null,
+      "run_at": "2026-11-29T16:01:45Z",
+      "signal_reason": "cluster_changed_into_top_rsi_cluster",
+      "symbol": "CAKEUSDT",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "top_rsi_clusters": "2"
+    },
+    {
+      "close": 0.14832,
+      "cluster_changed": true,
+      "current_cluster": 0,
+      "current_cluster_rsi_mean": 68.25012254190496,
+      "initial": false,
+      "is_highest_rsi": true,
+      "is_top_rsi_cluster": true,
+      "previous_cluster": 1,
+      "rsi": 86.25698324022338,
+      "rsi_rank": null,
+      "run_at": "2026-11-29T16:01:45Z",
+      "signal_reason": "cluster_changed_into_top_rsi_cluster",
+      "symbol": "JSTUSDT",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "top_rsi_clusters": "0"
+    },
+    {
+      "close": 0.03753,
+      "cluster_changed": true,
+      "current_cluster": 1,
+      "current_cluster_rsi_mean": 67.03988199737957,
+      "initial": false,
+      "is_highest_rsi": true,
+      "is_top_rsi_cluster": true,
+      "previous_cluster": 2,
+      "rsi": 43.00932090545937,
+      "rsi_rank": null,
+      "run_at": "2026-11-29T16:01:45Z",
+      "signal_reason": "cluster_changed_into_top_rsi_cluster",
+      "symbol": "SEIUSDT",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "top_rsi_clusters": "1"
+    },
+    {
+      "close": 72.04,
+      "cluster_changed": true,
+      "current_cluster": 2,
+      "current_cluster_rsi_mean": 65.7318799554029,
+      "initial": false,
+      "is_highest_rsi": true,
+      "is_top_rsi_cluster": true,
+      "previous_cluster": 1,
+      "rsi": 38.38771593090228,
+      "rsi_rank": null,
+      "run_at": "2026-11-29T16:01:45Z",
+      "signal_reason": "cluster_changed_into_top_rsi_cluster",
+      "symbol": "SOLUSDT",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "top_rsi_clusters": "2"
+    }
+  ],
   "skipped_symbols": [],
   "symbols": {
     "1000PEPEUSDT": {
       "Rank": 39,
       "Symbol": "PEPE",
-      "close": 0.0033708,
+      "close": 0.0034941,
       "cluster": 1,
-      "cluster_age_bars": 36,
+      "cluster_age_bars": 37,
       "cluster_started_at": "2026-11-23T12:00:00Z",
-      "current_cluster_rsi_mean": 52.03209283362353,
+      "current_cluster_rsi_mean": 52.028026162479186,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -30,10 +99,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 26.199740596627777,
-      "rsi_rank": 36,
+      "rsi": 40.6982803543512,
+      "rsi_rank": 21,
       "ticker": "Pepe",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -41,11 +110,11 @@
     "AAVEUSDT": {
       "Rank": 43,
       "Symbol": "AAVE",
-      "close": 90.78,
-      "cluster": 0,
-      "cluster_age_bars": 5,
-      "cluster_started_at": "2026-11-28T16:00:00Z",
-      "current_cluster_rsi_mean": 34.1166686427478,
+      "close": 91.99,
+      "cluster": 1,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 47.979375476361874,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -56,11 +125,11 @@
       "mom_7d": -0.1464124358679837,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 22.678396871945296,
-      "rsi_rank": 41,
+      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 1",
+      "rsi": 31.6591928251121,
+      "rsi_rank": 46,
       "ticker": "Aave",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -68,11 +137,11 @@
     "ADAUSDT": {
       "Rank": 15,
       "Symbol": "ADA",
-      "close": 0.1421,
+      "close": 0.1451,
       "cluster": 1,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 48.906759997423855,
+      "current_cluster_rsi_mean": 48.89966687529055,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -84,10 +153,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 22.75449101796407,
-      "rsi_rank": 40,
+      "rsi": 27.528089887640405,
+      "rsi_rank": 55,
       "ticker": "Cardano",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -95,11 +164,11 @@
     "AEROUSDT": {
       "Rank": 80,
       "Symbol": "AERO",
-      "close": 0.3718,
+      "close": 0.3758,
       "cluster": 1,
-      "cluster_age_bars": 42,
+      "cluster_age_bars": 43,
       "cluster_started_at": "2026-11-22T12:00:00Z",
-      "current_cluster_rsi_mean": 51.72432060471007,
+      "current_cluster_rsi_mean": 51.70367304492593,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -111,10 +180,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 7.058823529411782,
+      "rsi": 15.384615384615401,
       "rsi_rank": 65,
       "ticker": "Aero",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -122,11 +191,11 @@
     "ALGOUSDT": {
       "Rank": 70,
       "Symbol": "ALGO",
-      "close": 0.07681,
+      "close": 0.07942,
       "cluster": 1,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 51.989881204630024,
+      "current_cluster_rsi_mean": 51.98427903298766,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -138,10 +207,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 20.125000000000128,
-      "rsi_rank": 49,
+      "rsi": 36.92003948667327,
+      "rsi_rank": 28,
       "ticker": "Algorand",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -149,11 +218,11 @@
     "APTUSDT": {
       "Rank": 83,
       "Symbol": "APT",
-      "close": 0.369,
+      "close": 0.3823,
       "cluster": 0,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 43.855093600173866,
+      "current_cluster_rsi_mean": 43.85503936252467,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -165,10 +234,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 33.553719008264466,
-      "rsi_rank": 16,
+      "rsi": 43.69747899159665,
+      "rsi_rank": 13,
       "ticker": "Aptos",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -176,11 +245,11 @@
     "ARBUSDT": {
       "Rank": 58,
       "Symbol": "ARB",
-      "close": 0.11035,
+      "close": 0.1128,
       "cluster": 0,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 45.55893354585189,
+      "current_cluster_rsi_mean": 45.554249027759894,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -192,10 +261,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 22.04155374887081,
-      "rsi_rank": 45,
+      "rsi": 32.84046692607005,
+      "rsi_rank": 44,
       "ticker": "Arbitrum",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -203,11 +272,11 @@
     "ASTERUSDT": {
       "Rank": 41,
       "Symbol": "ASTER",
-      "close": 0.4931,
+      "close": 0.498,
       "cluster": 0,
-      "cluster_age_bars": 11,
+      "cluster_age_bars": 12,
       "cluster_started_at": "2026-11-27T16:00:00Z",
-      "current_cluster_rsi_mean": 48.09831922286915,
+      "current_cluster_rsi_mean": 48.090338634497144,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -219,10 +288,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 30.602409638554164,
-      "rsi_rank": 27,
+      "rsi": 39.024390243902396,
+      "rsi_rank": 24,
       "ticker": "Aster",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -230,11 +299,11 @@
     "ATOMUSDT": {
       "Rank": 71,
       "Symbol": "ATOM",
-      "close": 1.136,
+      "close": 1.156,
       "cluster": 0,
-      "cluster_age_bars": 1,
+      "cluster_age_bars": 2,
       "cluster_started_at": "2026-11-29T08:00:00Z",
-      "current_cluster_rsi_mean": 29.87272508867755,
+      "current_cluster_rsi_mean": 29.868519069583126,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -245,11 +314,11 @@
       "mom_7d": -0.0119639639639638,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 0",
-      "rsi": 17.105263157894726,
+      "recent_5_clusters": "2 -> 2 -> 2 -> 0 -> 0",
+      "rsi": 25.443786982248483,
       "rsi_rank": 57,
       "ticker": "Cosmos",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -257,11 +326,11 @@
     "AVAXUSDT": {
       "Rank": 22,
       "Symbol": "AVAX",
-      "close": 6.328,
+      "close": 6.489,
       "cluster": 1,
-      "cluster_age_bars": 10,
+      "cluster_age_bars": 11,
       "cluster_started_at": "2026-11-27T20:00:00Z",
-      "current_cluster_rsi_mean": 45.30617813064588,
+      "current_cluster_rsi_mean": 45.30212735083776,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -273,10 +342,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 19.482496194824975,
-      "rsi_rank": 52,
+      "rsi": 33.54271356783916,
+      "rsi_rank": 43,
       "ticker": "Avalanche",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -284,11 +353,11 @@
     "BCHUSDT": {
       "Rank": 20,
       "Symbol": "BCH",
-      "close": 205.53,
+      "close": 210.86,
       "cluster": 1,
-      "cluster_age_bars": 1,
+      "cluster_age_bars": 2,
       "cluster_started_at": "2026-11-29T08:00:00Z",
-      "current_cluster_rsi_mean": 46.14476777107228,
+      "current_cluster_rsi_mean": 46.14495028420721,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -299,11 +368,11 @@
       "mom_7d": -0.1605523730035281,
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
-      "recent_5_clusters": "1 -> 1 -> 2 -> 2 -> 1",
-      "rsi": 33.343789209535785,
-      "rsi_rank": 17,
+      "recent_5_clusters": "1 -> 2 -> 2 -> 1 -> 1",
+      "rsi": 46.707638279192274,
+      "rsi_rank": 9,
       "ticker": "Bitcoin Cash",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -311,11 +380,11 @@
     "BNBUSDT": {
       "Rank": 4,
       "Symbol": "BNB",
-      "close": 547.86,
+      "close": 552.96,
       "cluster": 2,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 47.60933251782183,
+      "current_cluster_rsi_mean": 47.60434511607886,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -327,10 +396,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 27.008860372746952,
-      "rsi_rank": 34,
+      "rsi": 32.322946175637455,
+      "rsi_rank": 45,
       "ticker": "BNB",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -338,11 +407,11 @@
     "BTCUSDT": {
       "Rank": 1,
       "Symbol": "BTC",
-      "close": 59071.6,
+      "close": 59957.2,
       "cluster": 1,
-      "cluster_age_bars": 10,
+      "cluster_age_bars": 11,
       "cluster_started_at": "2026-11-27T20:00:00Z",
-      "current_cluster_rsi_mean": 45.54337059829419,
+      "current_cluster_rsi_mean": 45.538191009740906,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -354,10 +423,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 18.901393354769567,
-      "rsi_rank": 54,
+      "rsi": 30.90585334672633,
+      "rsi_rank": 47,
       "ticker": "Bitcoin",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -365,14 +434,14 @@
     "CAKEUSDT": {
       "Rank": 75,
       "Symbol": "CAKE",
-      "close": 1.5217,
-      "cluster": 1,
+      "close": 1.5409,
+      "cluster": 2,
       "cluster_age_bars": 1,
-      "cluster_started_at": "2026-11-29T08:00:00Z",
-      "current_cluster_rsi_mean": 45.26112236208653,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 66.03029188490638,
       "is_highest_rsi": false,
       "is_leader": false,
-      "is_top_rsi_cluster": false,
+      "is_top_rsi_cluster": true,
       "leader": false,
       "leader_pass_count": 2,
       "leader_score": 0.5946969696969697,
@@ -380,11 +449,11 @@
       "mom_7d": -0.1117947648347065,
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
-      "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 1",
-      "rsi": 16.36363636363629,
-      "rsi_rank": 58,
+      "recent_5_clusters": "2 -> 2 -> 2 -> 1 -> 2",
+      "rsi": 29.65686274509794,
+      "rsi_rank": 49,
       "ticker": "PancakeSwap",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -392,11 +461,11 @@
     "CCUSDT": {
       "Rank": 24,
       "Symbol": "CC",
-      "close": 0.07168,
+      "close": 0.07352,
       "cluster": 1,
-      "cluster_age_bars": 16,
+      "cluster_age_bars": 17,
       "cluster_started_at": "2026-11-26T20:00:00Z",
-      "current_cluster_rsi_mean": 45.175656240440745,
+      "current_cluster_rsi_mean": 45.17240500279828,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -408,10 +477,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 35.331010452961664,
-      "rsi_rank": 9,
+      "rsi": 42.288557213930375,
+      "rsi_rank": 17,
       "ticker": "Canton",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -419,11 +488,11 @@
     "CRVUSDT": {
       "Rank": 94,
       "Symbol": "CRV",
-      "close": 0.1662,
+      "close": 0.1686,
       "cluster": 1,
-      "cluster_age_bars": 23,
+      "cluster_age_bars": 24,
       "cluster_started_at": "2026-11-25T16:00:00Z",
-      "current_cluster_rsi_mean": 50.80350753680124,
+      "current_cluster_rsi_mean": 50.79855953388531,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -435,10 +504,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 31.46417445482861,
-      "rsi_rank": 22,
+      "rsi": 35.67251461988303,
+      "rsi_rank": 34,
       "ticker": "Curve DAO Token",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -446,11 +515,11 @@
     "DASHUSDT": {
       "Rank": 78,
       "Symbol": "DASH",
-      "close": 34.91,
+      "close": 36.08,
       "cluster": 1,
-      "cluster_age_bars": 18,
+      "cluster_age_bars": 19,
       "cluster_started_at": "2026-11-26T12:00:00Z",
-      "current_cluster_rsi_mean": 52.09419716273414,
+      "current_cluster_rsi_mean": 52.09200883004763,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -462,10 +531,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 22.418879056047032,
-      "rsi_rank": 43,
+      "rsi": 44.470046082949246,
+      "rsi_rank": 11,
       "ticker": "Dash",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -473,11 +542,11 @@
     "DOGEUSDT": {
       "Rank": 11,
       "Symbol": "DOGE",
-      "close": 0.0561,
+      "close": 0.0579,
       "cluster": 1,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 50.119649773674944,
+      "current_cluster_rsi_mean": 50.11897354263957,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -489,10 +558,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 34.43579766536962,
-      "rsi_rank": 12,
+      "rsi": 48.153846153846175,
+      "rsi_rank": 6,
       "ticker": "Dogecoin",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -500,11 +569,11 @@
     "DOTUSDT": {
       "Rank": 49,
       "Symbol": "DOT",
-      "close": 0.6277,
+      "close": 0.6387,
       "cluster": 1,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 44.974961785077106,
+      "current_cluster_rsi_mean": 44.96800747212186,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -516,10 +585,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 14.096385542168619,
-      "rsi_rank": 63,
+      "rsi": 24.863088718510383,
+      "rsi_rank": 58,
       "ticker": "Polkadot",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -527,11 +596,11 @@
     "ENAUSDT": {
       "Rank": 40,
       "Symbol": "ENA",
-      "close": 0.09869,
+      "close": 0.10045,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 49.548966881576575,
+      "current_cluster_rsi_mean": 49.542214632871534,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -543,10 +612,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 35.38860103626941,
-      "rsi_rank": 8,
+      "rsi": 34.43743427970554,
+      "rsi_rank": 39,
       "ticker": "Ethena",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -554,11 +623,11 @@
     "ETCUSDT": {
       "Rank": 57,
       "Symbol": "ETC",
-      "close": 5.634,
+      "close": 5.741,
       "cluster": 1,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 44.252831309112246,
+      "current_cluster_rsi_mean": 44.247497015782066,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -570,10 +639,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 14.226804123711204,
-      "rsi_rank": 61,
+      "rsi": 28.399311531841505,
+      "rsi_rank": 52,
       "ticker": "Ethereum Classic",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -581,11 +650,11 @@
     "ETHFIUSDT": {
       "Rank": 76,
       "Symbol": "ETHFI",
-      "close": 0.4136,
+      "close": 0.4161,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 33.28264561530311,
+      "current_cluster_rsi_mean": 33.27542354008591,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -597,10 +666,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 18.749999999999986,
-      "rsi_rank": 55,
+      "rsi": 22.687861271676297,
+      "rsi_rank": 61,
       "ticker": "ether.fi",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -608,11 +677,11 @@
     "ETHUSDT": {
       "Rank": 2,
       "Symbol": "ETH",
-      "close": 1637.41,
+      "close": 1659.22,
       "cluster": 1,
-      "cluster_age_bars": 10,
+      "cluster_age_bars": 11,
       "cluster_started_at": "2026-11-27T20:00:00Z",
-      "current_cluster_rsi_mean": 47.35827793843437,
+      "current_cluster_rsi_mean": 47.35028675923685,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -624,10 +693,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 14.104595879556499,
-      "rsi_rank": 62,
+      "rsi": 23.424696241876347,
+      "rsi_rank": 60,
       "ticker": "Ethereum",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -635,11 +704,11 @@
     "FETUSDT": {
       "Rank": 95,
       "Symbol": "FET",
-      "close": 0.1193,
+      "close": 0.1239,
       "cluster": 2,
-      "cluster_age_bars": 19,
+      "cluster_age_bars": 20,
       "cluster_started_at": "2026-11-26T08:00:00Z",
-      "current_cluster_rsi_mean": 67.71493475166037,
+      "current_cluster_rsi_mean": 67.69998236306105,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": true,
@@ -651,10 +720,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 41.314553990610335,
+      "rsi": 48.97959183673469,
       "rsi_rank": 5,
       "ticker": "Artificial Superintelligence Alliance",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -662,11 +731,11 @@
     "FFUSDT": {
       "Rank": 98,
       "Symbol": "FF",
-      "close": 0.09769,
+      "close": 0.09505,
       "cluster": 0,
-      "cluster_age_bars": 3,
+      "cluster_age_bars": 4,
       "cluster_started_at": "2026-11-29T00:00:00Z",
-      "current_cluster_rsi_mean": 33.053701788894145,
+      "current_cluster_rsi_mean": 33.06254754752699,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -677,11 +746,11 @@
       "mom_7d": 0.0369426751592358,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "1 -> 1 -> 0 -> 0 -> 0",
-      "rsi": 39.43502824858756,
-      "rsi_rank": 6,
+      "recent_5_clusters": "1 -> 0 -> 0 -> 0 -> 0",
+      "rsi": 37.32620320855614,
+      "rsi_rank": 27,
       "ticker": "Falcon Finance",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -689,11 +758,11 @@
     "FILUSDT": {
       "Rank": 74,
       "Symbol": "FIL",
-      "close": 0.5007,
+      "close": 0.5105,
       "cluster": 1,
-      "cluster_age_bars": 16,
+      "cluster_age_bars": 17,
       "cluster_started_at": "2026-11-26T20:00:00Z",
-      "current_cluster_rsi_mean": 47.52301460145288,
+      "current_cluster_rsi_mean": 47.5168221191996,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -705,10 +774,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 22.37762237762233,
-      "rsi_rank": 44,
+      "rsi": 29.22422954303927,
+      "rsi_rank": 50,
       "ticker": "Filecoin",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -716,11 +785,11 @@
     "HBARUSDT": {
       "Rank": 30,
       "Symbol": "HBAR",
-      "close": 0.05134,
+      "close": 0.05245,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 51.51830376202274,
+      "current_cluster_rsi_mean": 51.50912214461754,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -732,10 +801,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 19.81651376146786,
-      "rsi_rank": 51,
+      "rsi": 23.73472949389172,
+      "rsi_rank": 59,
       "ticker": "Hedera",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -743,11 +812,11 @@
     "HYPEUSDT": {
       "Rank": 9,
       "Symbol": "HYPE",
-      "close": 62.746,
+      "close": 64.869,
       "cluster": 1,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 48.98222993872922,
+      "current_cluster_rsi_mean": 48.98086031938841,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -759,10 +828,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 26.881270903010034,
-      "rsi_rank": 35,
+      "rsi": 46.95793255301885,
+      "rsi_rank": 8,
       "ticker": "Hyperliquid",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -770,11 +839,11 @@
     "ICPUSDT": {
       "Rank": 50,
       "Symbol": "ICP",
-      "close": 1.895,
+      "close": 1.947,
       "cluster": 0,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 36.00640997000241,
+      "current_cluster_rsi_mean": 36.00602639915611,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -786,10 +855,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 18.677042801556425,
-      "rsi_rank": 56,
+      "rsi": 35.21126760563381,
+      "rsi_rank": 37,
       "ticker": "Internet Computer",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -797,11 +866,11 @@
     "INJUSDT": {
       "Rank": 66,
       "Symbol": "INJ",
-      "close": 6.098,
+      "close": 6.169,
       "cluster": 1,
-      "cluster_age_bars": 12,
+      "cluster_age_bars": 13,
       "cluster_started_at": "2026-11-27T12:00:00Z",
-      "current_cluster_rsi_mean": 46.355146049746054,
+      "current_cluster_rsi_mean": 46.35150557639207,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -813,10 +882,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 37.937937937937924,
-      "rsi_rank": 7,
+      "rsi": 36.54042988741042,
+      "rsi_rank": 29,
       "ticker": "Injective",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -824,14 +893,14 @@
     "JSTUSDT": {
       "Rank": 53,
       "Symbol": "JST",
-      "close": 0.14813,
-      "cluster": 1,
-      "cluster_age_bars": 11,
-      "cluster_started_at": "2026-11-27T16:00:00Z",
-      "current_cluster_rsi_mean": 54.10921035791313,
+      "close": 0.14832,
+      "cluster": 0,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 68.25012254190496,
       "is_highest_rsi": true,
       "is_leader": true,
-      "is_top_rsi_cluster": false,
+      "is_top_rsi_cluster": true,
       "leader": true,
       "leader_pass_count": 4,
       "leader_score": 0.8560606060606061,
@@ -839,11 +908,11 @@
       "mom_7d": 0.0062849162011175,
       "momentum_leader_pass": true,
       "rank_leader_pass": true,
-      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 83.94648829431443,
+      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 0",
+      "rsi": 86.25698324022338,
       "rsi_rank": 1,
       "ticker": "JUST",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -851,11 +920,11 @@
     "JUPUSDT": {
       "Rank": 63,
       "Symbol": "JUP",
-      "close": 0.2363,
+      "close": 0.2425,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 48.2859588808047,
+      "current_cluster_rsi_mean": 48.284021813297834,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -867,10 +936,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 32.807570977918004,
-      "rsi_rank": 19,
+      "rsi": 43.048128342245974,
+      "rsi_rank": 15,
       "ticker": "Jupiter",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -878,11 +947,11 @@
     "KASUSDT": {
       "Rank": 67,
       "Symbol": "KAS",
-      "close": 0.02551,
+      "close": 0.02608,
       "cluster": 1,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 48.90592042812624,
+      "current_cluster_rsi_mean": 48.901663414650564,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -894,10 +963,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 19.920318725099634,
-      "rsi_rank": 50,
+      "rsi": 36.3945578231292,
+      "rsi_rank": 30,
       "ticker": "Kaspa",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -905,11 +974,11 @@
     "KITEUSDT": {
       "Rank": 93,
       "Symbol": "KITE",
-      "close": 0.13628,
+      "close": 0.13601,
       "cluster": 1,
-      "cluster_age_bars": 13,
+      "cluster_age_bars": 14,
       "cluster_started_at": "2026-11-27T08:00:00Z",
-      "current_cluster_rsi_mean": 48.15812569897817,
+      "current_cluster_rsi_mean": 48.14432888469414,
       "is_highest_rsi": false,
       "is_leader": true,
       "is_top_rsi_cluster": false,
@@ -921,10 +990,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": true,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 34.615384615384656,
-      "rsi_rank": 11,
+      "rsi": 35.189120271993204,
+      "rsi_rank": 38,
       "ticker": "Kite",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -932,11 +1001,11 @@
     "LINKUSDT": {
       "Rank": 14,
       "Symbol": "LINK",
-      "close": 9.148,
+      "close": 9.245,
       "cluster": 1,
-      "cluster_age_bars": 2,
+      "cluster_age_bars": 3,
       "cluster_started_at": "2026-11-29T04:00:00Z",
-      "current_cluster_rsi_mean": 66.82438275036262,
+      "current_cluster_rsi_mean": 66.80459814057781,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": true,
@@ -947,11 +1016,11 @@
       "mom_7d": -0.0930442804428043,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "2 -> 2 -> 2 -> 1 -> 1",
+      "recent_5_clusters": "2 -> 2 -> 1 -> 1 -> 1",
       "rsi": 34.23913043478258,
-      "rsi_rank": 14,
+      "rsi_rank": 40,
       "ticker": "Chainlink",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -959,11 +1028,11 @@
     "LTCUSDT": {
       "Rank": 21,
       "Symbol": "LTC",
-      "close": 42.94,
+      "close": 44.24,
       "cluster": 1,
-      "cluster_age_bars": 22,
+      "cluster_age_bars": 23,
       "cluster_started_at": "2026-11-25T20:00:00Z",
-      "current_cluster_rsi_mean": 66.0151608517182,
+      "current_cluster_rsi_mean": 66.0039395421111,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": true,
@@ -975,10 +1044,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 34.647302904564256,
-      "rsi_rank": 10,
+      "rsi": 47.50000000000002,
+      "rsi_rank": 7,
       "ticker": "Litecoin",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -986,11 +1055,11 @@
     "MORPHOUSDT": {
       "Rank": 56,
       "Symbol": "MORPHO",
-      "close": 1.5332,
+      "close": 1.5457,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 48.26698774184355,
+      "current_cluster_rsi_mean": 48.25127815900173,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1002,10 +1071,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 11.716461628588178,
+      "rsi": 18.465909090909165,
       "rsi_rank": 64,
       "ticker": "Morpho",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1013,11 +1082,11 @@
     "MUSDT": {
       "Rank": 38,
       "Symbol": "M",
-      "close": 0.7408,
+      "close": 0.7255,
       "cluster": 1,
-      "cluster_age_bars": 2,
+      "cluster_age_bars": 3,
       "cluster_started_at": "2026-11-29T04:00:00Z",
-      "current_cluster_rsi_mean": 48.01690124993429,
+      "current_cluster_rsi_mean": 48.00290337439294,
       "is_highest_rsi": false,
       "is_leader": true,
       "is_top_rsi_cluster": false,
@@ -1028,11 +1097,11 @@
       "mom_7d": 0.0006132711885193,
       "momentum_leader_pass": true,
       "rank_leader_pass": true,
-      "recent_5_clusters": "1 -> 2 -> 2 -> 1 -> 1",
-      "rsi": 27.53807106598984,
-      "rsi_rank": 33,
+      "recent_5_clusters": "2 -> 2 -> 1 -> 1 -> 1",
+      "rsi": 27.91595197255573,
+      "rsi_rank": 54,
       "ticker": "MemeCore",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1040,11 +1109,11 @@
     "NEARUSDT": {
       "Rank": 18,
       "Symbol": "NEAR",
-      "close": 2.912,
+      "close": 2.956,
       "cluster": 2,
-      "cluster_age_bars": 12,
+      "cluster_age_bars": 13,
       "cluster_started_at": "2026-11-27T12:00:00Z",
-      "current_cluster_rsi_mean": 47.88406383678331,
+      "current_cluster_rsi_mean": 47.880458790502125,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1056,10 +1125,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 30.784708249497,
+      "rsi": 37.73946360153258,
       "rsi_rank": 26,
       "ticker": "NEAR Protocol",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1067,11 +1136,11 @@
     "NIGHTUSDT": {
       "Rank": 69,
       "Symbol": "NIGHT",
-      "close": 0.05343,
+      "close": 0.05428,
       "cluster": 2,
-      "cluster_age_bars": 37,
+      "cluster_age_bars": 38,
       "cluster_started_at": "2026-11-23T08:00:00Z",
-      "current_cluster_rsi_mean": 52.09847848558746,
+      "current_cluster_rsi_mean": 52.11170270964731,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1083,10 +1152,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 61.32570338578922,
+      "rsi": 61.8711800658204,
       "rsi_rank": 2,
       "ticker": "Midnight",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1094,11 +1163,11 @@
     "ONDOUSDT": {
       "Rank": 44,
       "Symbol": "ONDO",
-      "close": 0.2736,
+      "close": 0.2804,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 47.85009190917998,
+      "current_cluster_rsi_mean": 47.845643993584375,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1110,10 +1179,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 32.08255159474669,
-      "rsi_rank": 21,
+      "rsi": 35.58718861209964,
+      "rsi_rank": 35,
       "ticker": "Ondo",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1121,11 +1190,11 @@
     "PENGUUSDT": {
       "Rank": 91,
       "Symbol": "PENGU",
-      "close": 0.004204,
+      "close": 0.004391,
       "cluster": 0,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 53.0110579426984,
+      "current_cluster_rsi_mean": 53.00420861363834,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1137,10 +1206,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 24.598930481283446,
-      "rsi_rank": 37,
+      "rsi": 41.00418410041842,
+      "rsi_rank": 19,
       "ticker": "Pudgy Penguins",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1148,11 +1217,11 @@
     "POLUSDT": {
       "Rank": 62,
       "Symbol": "POL",
-      "close": 0.07462,
+      "close": 0.07609,
       "cluster": 2,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 50.38304851064822,
+      "current_cluster_rsi_mean": 50.37705562283384,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1164,10 +1233,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 21.07623318385646,
-      "rsi_rank": 47,
+      "rsi": 35.91022443890273,
+      "rsi_rank": 33,
       "ticker": "Polygon (prev. MATIC)",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1175,11 +1244,11 @@
     "PUMPUSDT": {
       "Rank": 46,
       "Symbol": "PUMP",
-      "close": 0.002544,
+      "close": 0.002634,
       "cluster": 1,
-      "cluster_age_bars": 12,
+      "cluster_age_bars": 13,
       "cluster_started_at": "2026-11-27T12:00:00Z",
-      "current_cluster_rsi_mean": 55.86007480247083,
+      "current_cluster_rsi_mean": 55.85445824784622,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1191,10 +1260,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 33.06451612903227,
-      "rsi_rank": 18,
+      "rsi": 49.305555555555564,
+      "rsi_rank": 4,
       "ticker": "Pump.fun",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1202,11 +1271,11 @@
     "PYTHUSDT": {
       "Rank": 79,
       "Symbol": "PYTH",
-      "close": 0.04511,
-      "cluster": 0,
-      "cluster_age_bars": 6,
-      "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 33.755228078362535,
+      "close": 0.0462,
+      "cluster": 1,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 47.183561119230134,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1217,11 +1286,11 @@
       "mom_7d": -0.0350956469347795,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 16.30012936610605,
-      "rsi_rank": 59,
+      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 1",
+      "rsi": 27.517564402810294,
+      "rsi_rank": 56,
       "ticker": "Pyth Network",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1229,11 +1298,11 @@
     "QNTUSDT": {
       "Rank": 37,
       "Symbol": "QNT",
-      "close": 138.88,
+      "close": 140.31,
       "cluster": 2,
-      "cluster_age_bars": 46,
+      "cluster_age_bars": 47,
       "cluster_started_at": "2026-11-21T20:00:00Z",
-      "current_cluster_rsi_mean": 50.288124209648494,
+      "current_cluster_rsi_mean": 50.279289112094176,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1245,10 +1314,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 15.568513119533478,
-      "rsi_rank": 60,
+      "rsi": 22.21018418201517,
+      "rsi_rank": 63,
       "ticker": "Quant",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1256,11 +1325,11 @@
     "RENDERUSDT": {
       "Rank": 64,
       "Symbol": "RENDER",
-      "close": 1.301,
+      "close": 1.325,
       "cluster": 0,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 49.203255722842286,
+      "current_cluster_rsi_mean": 49.19909069383152,
       "is_highest_rsi": false,
       "is_leader": true,
       "is_top_rsi_cluster": false,
@@ -1272,10 +1341,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": true,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 30.935251798561154,
+      "rsi": 39.240506329113956,
       "rsi_rank": 23,
       "ticker": "Render",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1283,14 +1352,14 @@
     "SEIUSDT": {
       "Rank": 97,
       "Symbol": "SEI",
-      "close": 0.03657,
-      "cluster": 2,
-      "cluster_age_bars": 2,
-      "cluster_started_at": "2026-11-29T04:00:00Z",
-      "current_cluster_rsi_mean": 47.42377827888696,
+      "close": 0.03753,
+      "cluster": 1,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 67.03988199737957,
       "is_highest_rsi": false,
       "is_leader": false,
-      "is_top_rsi_cluster": false,
+      "is_top_rsi_cluster": true,
       "leader": false,
       "leader_pass_count": 1,
       "leader_score": 0.6969696969696969,
@@ -1298,11 +1367,11 @@
       "mom_7d": -0.0877005347593583,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "1 -> 1 -> 1 -> 2 -> 2",
-      "rsi": 34.341906202723095,
-      "rsi_rank": 13,
+      "recent_5_clusters": "1 -> 1 -> 2 -> 2 -> 1",
+      "rsi": 43.00932090545937,
+      "rsi_rank": 16,
       "ticker": "Sei",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1310,11 +1379,11 @@
     "SKYUSDT": {
       "Rank": 51,
       "Symbol": "SKY",
-      "close": 0.04545,
+      "close": 0.04587,
       "cluster": 0,
-      "cluster_age_bars": 2,
+      "cluster_age_bars": 3,
       "cluster_started_at": "2026-11-29T04:00:00Z",
-      "current_cluster_rsi_mean": 47.40651939291426,
+      "current_cluster_rsi_mean": 47.4058729495351,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1325,11 +1394,11 @@
       "mom_7d": -0.1199568832768709,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "2 -> 2 -> 2 -> 0 -> 0",
-      "rsi": 44.57912457912458,
-      "rsi_rank": 4,
+      "recent_5_clusters": "2 -> 2 -> 0 -> 0 -> 0",
+      "rsi": 46.65341285619617,
+      "rsi_rank": 10,
       "ticker": "Sky",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1337,14 +1406,14 @@
     "SOLUSDT": {
       "Rank": 7,
       "Symbol": "SOL",
-      "close": 70.45,
-      "cluster": 1,
-      "cluster_age_bars": 6,
-      "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 46.68823793904962,
+      "close": 72.04,
+      "cluster": 2,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 65.7318799554029,
       "is_highest_rsi": false,
       "is_leader": false,
-      "is_top_rsi_cluster": false,
+      "is_top_rsi_cluster": true,
       "leader": false,
       "leader_pass_count": 3,
       "leader_score": 0.7954545454545454,
@@ -1352,11 +1421,11 @@
       "mom_7d": -0.1328003553186763,
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
-      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 22.65060240963892,
-      "rsi_rank": 42,
+      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 2",
+      "rsi": 38.38771593090228,
+      "rsi_rank": 25,
       "ticker": "Solana",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1364,11 +1433,11 @@
     "SPXUSDT": {
       "Rank": 99,
       "Symbol": "SPX",
-      "close": 0.2677,
+      "close": 0.2731,
       "cluster": 2,
-      "cluster_age_bars": 22,
+      "cluster_age_bars": 23,
       "cluster_started_at": "2026-11-25T20:00:00Z",
-      "current_cluster_rsi_mean": 49.09847489683918,
+      "current_cluster_rsi_mean": 49.09383445335857,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1380,10 +1449,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 27.906976744185883,
-      "rsi_rank": 32,
+      "rsi": 39.65517241379308,
+      "rsi_rank": 22,
       "ticker": "SPX6900",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1391,11 +1460,11 @@
     "STABLEUSDT": {
       "Rank": 85,
       "Symbol": "STABLE",
-      "close": 0.02358,
+      "close": 0.0238,
       "cluster": 0,
-      "cluster_age_bars": 9,
+      "cluster_age_bars": 10,
       "cluster_started_at": "2026-11-28T00:00:00Z",
-      "current_cluster_rsi_mean": 54.11180511248707,
+      "current_cluster_rsi_mean": 54.07995538611231,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1407,10 +1476,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 30.45112781954886,
-      "rsi_rank": 29,
+      "rsi": 33.82352941176471,
+      "rsi_rank": 41,
       "ticker": "Stable",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1418,11 +1487,11 @@
     "STXUSDT": {
       "Rank": 77,
       "Symbol": "STX",
-      "close": 0.26,
+      "close": 0.2617,
       "cluster": 2,
-      "cluster_age_bars": 44,
+      "cluster_age_bars": 45,
       "cluster_started_at": "2026-11-22T04:00:00Z",
-      "current_cluster_rsi_mean": 47.747382306155394,
+      "current_cluster_rsi_mean": 47.74621108859745,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1434,10 +1503,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 45.51148225469733,
-      "rsi_rank": 3,
+      "rsi": 44.34968017057567,
+      "rsi_rank": 12,
       "ticker": "Stacks",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1445,11 +1514,11 @@
     "SUIUSDT": {
       "Rank": 25,
       "Symbol": "SUI",
-      "close": 0.6463,
+      "close": 0.6628,
       "cluster": 2,
-      "cluster_age_bars": 7,
+      "cluster_age_bars": 8,
       "cluster_started_at": "2026-11-28T08:00:00Z",
-      "current_cluster_rsi_mean": 49.07619036001322,
+      "current_cluster_rsi_mean": 49.07169389295821,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1461,10 +1530,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "2 -> 2 -> 2 -> 2 -> 2",
-      "rsi": 20.338983050847446,
-      "rsi_rank": 48,
+      "rsi": 36.05442176870743,
+      "rsi_rank": 32,
       "ticker": "Sui",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1472,11 +1541,11 @@
     "TAOUSDT": {
       "Rank": 33,
       "Symbol": "TAO",
-      "close": 179.41,
+      "close": 183.87,
       "cluster": 1,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 50.51646814764641,
+      "current_cluster_rsi_mean": 50.512479088570245,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1488,10 +1557,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 32.36493374108049,
+      "rsi": 40.89086859688196,
       "rsi_rank": 20,
       "ticker": "Bittensor",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1499,11 +1568,11 @@
     "TIAUSDT": {
       "Rank": 92,
       "Symbol": "TIA",
-      "close": 0.3251,
+      "close": 0.335,
       "cluster": 0,
-      "cluster_age_bars": 12,
+      "cluster_age_bars": 13,
       "cluster_started_at": "2026-11-27T12:00:00Z",
-      "current_cluster_rsi_mean": 48.52214486100347,
+      "current_cluster_rsi_mean": 48.519403942156124,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1515,10 +1584,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 30.81395348837212,
-      "rsi_rank": 24,
+      "rsi": 41.37931034482764,
+      "rsi_rank": 18,
       "ticker": "Celestia",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1526,11 +1595,11 @@
     "TRXUSDT": {
       "Rank": 8,
       "Symbol": "TRX",
-      "close": 0.29751,
+      "close": 0.29914,
       "cluster": 0,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 39.57270167934962,
+      "current_cluster_rsi_mean": 39.56724434247951,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1542,10 +1611,10 @@
       "momentum_leader_pass": true,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 21.66921898928021,
-      "rsi_rank": 46,
+      "rsi": 28.210526315789565,
+      "rsi_rank": 53,
       "ticker": "TRON",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1553,11 +1622,11 @@
     "UNIUSDT": {
       "Rank": 23,
       "Symbol": "UNI",
-      "close": 4.617,
+      "close": 4.707,
       "cluster": 1,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 50.84562583823422,
+      "current_cluster_rsi_mean": 50.84067269915852,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1569,10 +1638,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 30.795847750864965,
-      "rsi_rank": 25,
+      "rsi": 36.2041467304625,
+      "rsi_rank": 31,
       "ticker": "Uniswap",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1580,11 +1649,11 @@
     "VETUSDT": {
       "Rank": 89,
       "Symbol": "VET",
-      "close": 0.004599,
+      "close": 0.004666,
       "cluster": 1,
-      "cluster_age_bars": 6,
+      "cluster_age_bars": 7,
       "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 49.895959216941364,
+      "current_cluster_rsi_mean": 49.888486772710465,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1596,10 +1665,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 23.394495412843924,
-      "rsi_rank": 39,
+      "rsi": 28.733997155049735,
+      "rsi_rank": 51,
       "ticker": "VeChain",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1607,11 +1676,11 @@
     "VIRTUALUSDT": {
       "Rank": 96,
       "Symbol": "VIRTUAL",
-      "close": 0.3464,
+      "close": 0.3544,
       "cluster": 0,
-      "cluster_age_bars": 9,
+      "cluster_age_bars": 10,
       "cluster_started_at": "2026-11-28T00:00:00Z",
-      "current_cluster_rsi_mean": 50.759021487280414,
+      "current_cluster_rsi_mean": 50.749807284494565,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1623,10 +1692,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 23.99267399267397,
-      "rsi_rank": 38,
+      "rsi": 33.81410256410257,
+      "rsi_rank": 42,
       "ticker": "Virtuals Protocol",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         1
       ]
@@ -1634,11 +1703,11 @@
     "WLDUSDT": {
       "Rank": 55,
       "Symbol": "WLD",
-      "close": 0.2374,
+      "close": 0.2423,
       "cluster": 1,
-      "cluster_age_bars": 8,
+      "cluster_age_bars": 9,
       "cluster_started_at": "2026-11-28T04:00:00Z",
-      "current_cluster_rsi_mean": 48.237045639777904,
+      "current_cluster_rsi_mean": 48.23237263652517,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1650,10 +1719,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 30.21806853582558,
-      "rsi_rank": 30,
+      "rsi": 35.260115606936395,
+      "rsi_rank": 36,
       "ticker": "Worldcoin",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1661,11 +1730,11 @@
     "WLFIUSDT": {
       "Rank": 48,
       "Symbol": "WLFI",
-      "close": 0.0167,
+      "close": 0.01627,
       "cluster": 1,
-      "cluster_age_bars": 12,
+      "cluster_age_bars": 13,
       "cluster_started_at": "2026-11-27T12:00:00Z",
-      "current_cluster_rsi_mean": 36.191069031374205,
+      "current_cluster_rsi_mean": 36.14008368707685,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1677,10 +1746,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": true,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 3.0483271375464653,
+      "rsi": 3.0505952380952266,
       "rsi_rank": 66,
       "ticker": "World Liberty Financial",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         0
       ]
@@ -1688,11 +1757,11 @@
     "XLMUSDT": {
       "Rank": 16,
       "Symbol": "XLM",
-      "close": 0.1215,
-      "cluster": 0,
-      "cluster_age_bars": 6,
-      "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 38.45734828780106,
+      "close": 0.12358,
+      "cluster": 1,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 53.68103926656471,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1703,11 +1772,11 @@
       "mom_7d": -0.0469973890339425,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 0",
-      "rsi": 19.398907103825167,
-      "rsi_rank": 53,
+      "recent_5_clusters": "0 -> 0 -> 0 -> 0 -> 1",
+      "rsi": 22.504378283712782,
+      "rsi_rank": 62,
       "ticker": "Stellar",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1715,11 +1784,11 @@
     "XRPUSDT": {
       "Rank": 6,
       "Symbol": "XRP",
-      "close": 0.9264,
+      "close": 0.9453,
       "cluster": 1,
-      "cluster_age_bars": 9,
+      "cluster_age_bars": 10,
       "cluster_started_at": "2026-11-28T00:00:00Z",
-      "current_cluster_rsi_mean": 52.2036468726312,
+      "current_cluster_rsi_mean": 52.197651414739546,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1731,10 +1800,10 @@
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
       "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 28.085642317380263,
-      "rsi_rank": 31,
+      "rsi": 29.852579852579865,
+      "rsi_rank": 48,
       "ticker": "XRP",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1742,11 +1811,11 @@
     "ZECUSDT": {
       "Rank": 10,
       "Symbol": "ZEC",
-      "close": 718.37,
+      "close": 742.83,
       "cluster": 1,
-      "cluster_age_bars": 4,
+      "cluster_age_bars": 5,
       "cluster_started_at": "2026-11-28T20:00:00Z",
-      "current_cluster_rsi_mean": 49.42114983787247,
+      "current_cluster_rsi_mean": 49.421430511251835,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1757,11 +1826,11 @@
       "mom_7d": -0.2939545664573502,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "0 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 34.03667420246168,
-      "rsi_rank": 15,
+      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
+      "rsi": 50.297412128234875,
+      "rsi_rank": 3,
       "ticker": "Zcash",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
@@ -1769,11 +1838,11 @@
     "ZROUSDT": {
       "Rank": 72,
       "Symbol": "ZRO",
-      "close": 1.062,
-      "cluster": 1,
-      "cluster_age_bars": 6,
-      "cluster_started_at": "2026-11-28T12:00:00Z",
-      "current_cluster_rsi_mean": 36.147620357683024,
+      "close": 1.0999,
+      "cluster": 0,
+      "cluster_age_bars": 1,
+      "cluster_started_at": "2026-11-29T12:00:00Z",
+      "current_cluster_rsi_mean": 51.66711721688912,
       "is_highest_rsi": false,
       "is_leader": false,
       "is_top_rsi_cluster": false,
@@ -1784,11 +1853,11 @@
       "mom_7d": -0.0342419601837671,
       "momentum_leader_pass": false,
       "rank_leader_pass": false,
-      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 1",
-      "rsi": 30.51920641620937,
-      "rsi_rank": 28,
+      "recent_5_clusters": "1 -> 1 -> 1 -> 1 -> 0",
+      "rsi": 43.62628661916073,
+      "rsi_rank": 14,
       "ticker": "LayerZero",
-      "timestamp": "2026-11-29T08:00:00Z",
+      "timestamp": "2026-11-29T12:00:00Z",
       "top_rsi_clusters": [
         2
       ]
